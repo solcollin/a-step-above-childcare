@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Open book and sprout">
+  <circle cx="80" cy="80" r="80" fill="#E7F3EE"/>
+  <path d="M34 112 V62 c16-10 30-10 46 2 c16-12 30-12 46-2 v50 c-16-10-30-10-46 2 c-16-12-30-12-46-2z" fill="#FFFCF8" stroke="#2F5D4E" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M80 64 v46" stroke="#2F5D4E" stroke-width="4" stroke-linecap="round"/>
+  <path d="M80 58 c0-14 10-22 10-22 s-2 12-8 16" fill="none" stroke="#3E7362" stroke-width="3" stroke-linecap="round"/>
+  <path d="M80 54 c8-2 14-12 14-12 s-8 4-12 12" fill="#3E7362"/>
+  <path d="M80 54 c-6-4-8-14-8-14 s6 6 10 14" fill="#2F5D4E"/>
+</svg>

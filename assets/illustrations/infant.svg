@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Gentle moon and star">
+  <circle cx="80" cy="80" r="80" fill="#E4F2F4"/>
+  <path d="M98 40a42 42 0 1 0 0 80 32 32 0 1 1 0-80z" fill="#1E6274"/>
+  <path d="M116 48.5l2.4 6.4 6.8.3-5.3 4.4 1.8 6.6L116 62.4l-6.7 4.8 1.8-6.6-5.3-4.4 6.8-.3z" fill="#E7C27A"/>
+</svg>
