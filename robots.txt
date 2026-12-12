@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# After the live domain is connected, add a Sitemap line, for example:
+# Sitemap: https://example.com/sitemap.xml

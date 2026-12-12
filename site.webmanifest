@@ -1,0 +1,22 @@
+{
+  "name": "A Step Above Child Care",
+  "short_name": "A Step Above",
+  "description": "Infant, toddler, and preschool care in Somerset, Massachusetts.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF6F0",
+  "theme_color": "#B88078",
+  "lang": "en-US",
+  "icons": [
+    {
+      "src": "assets/favicon-32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
